@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: ai-resume-match
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/resumematch}
+
+server:
+  port: ${PORT:8080}
+
+openai:
+  api-key: ${OPENAI_API_KEY:}
+  embedding-model: text-embedding-3-small
+  chat-model: gpt-4o-mini
+  base-url: https://api.openai.com/v1
+
+jwt:
+  secret: ${JWT_SECRET:change-this-to-a-long-random-string-in-production-min-32-chars}
+  expiration-ms: 86400000 # 24 hours
+
+rate-limit:
+  analyze-requests-per-hour: 10
+
+logging:
+  level:
+    com.portfolio.resumematch: INFO
