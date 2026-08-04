@@ -91,6 +91,13 @@ curl http://localhost:8080/api/analyses \
   -H "Authorization: Bearer <token from register/login response>"
 ```
 
+
+
+API- POST /api/auth/register
+POST /api/auth/login
+POST /api/analyze
+GET  /api/analyses
+
 ## What I'd add next
 - Caching embeddings for repeated JD text (many job posts are near-duplicates across boards)
 - A minimal frontend instead of curl/Postman
